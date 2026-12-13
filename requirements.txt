@@ -1,5 +1,0 @@
-streamlit>=1.36,<2.0
-PuLp>=2.9.0
-pandas>=2.0
-plotly>=5.20
-openpyxl>=3.1
